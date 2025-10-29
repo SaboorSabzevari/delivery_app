@@ -18,14 +18,14 @@ samples, guidance on mobile development, and a full API reference.
 ## 📸 Screenshots:
 
 **Actual app looks even better! 😃**
-<img src="screenshots/Cover.jpg" width="30%" />
-<img src="screenshots/iPhone 16 Plus - 34.png" width="30%" />
-<img src="screenshots/iPhone 16 Plus - 35.png" width="30%" />
-<img src="screenshots/iPhone 16 Plus - 38.png" width="30%" />
-<img src="screenshots/iPhone 16 Plus - 40.png" width="30%" />
-<img src="screenshots/iPhone 16 Plus - 45.png" width="30%" />
-<img src="screenshots/iPhone 16 Plus - 48.png" width="30%" />
 
+![Cover](screenshots/Cover.jpg)
+![iPhone 34](screenshots/iPhone%2016%20Plus%20-%2034.png)
+![iPhone 35](screenshots/iPhone%2016%20Plus%20-%2035.png)
+![iPhone 38](screenshots/iPhone%2016%20Plus%20-%2038.png)
+![iPhone 40](screenshots/iPhone%2016%20Plus%20-%2040.png)
+![iPhone 45](screenshots/iPhone%2016%20Plus%20-%2045.png)
+![iPhone 48](screenshots/iPhone%2016%20Plus%20-%2048.png)
 
 
 
